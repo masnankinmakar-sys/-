@@ -1,1 +1,151 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Просмотр сайта</title><body style="margin:0;display:grid;place-items:center;min-height:100vh;background:#f5f4ee;color:#153a33;font:18px system-ui"><p style="padding:24px">Откройте полную ссылку, которую вам прислали.</p></body></html>
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Парная — бани и сауны Барнаула</title>
+<style>
+@font-face{font-family:Manrope;src:url(/s/gradus/public/manrope-cyrillic-wght-normal.woff2);font-display:swap;unicode-range:U+0400-052F}
+@font-face{font-family:Manrope;src:url(/s/gradus/public/manrope-latin-wght-normal.woff2);font-display:swap;unicode-range:U+0000-00FF}
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f2;color:#21271f;font:600 15px/1.4 Manrope,Arial,sans-serif}
+main{width:min(1450px,91%);margin:auto;padding-bottom:90px}
+header,.brand,button,.where,.bar,section,label,.switch,.meta,.actions{display:flex;align-items:center;gap:10px}
+header,.bar,section,.meta{justify-content:space-between}
+header{height:84px;border-bottom:1px solid #dadbd3}
+.brand{font-size:24px;letter-spacing:-1.3px;font-weight:800}
+.brand svg{color:#ba502f;width:36px;height:36px}
+.where{margin-right:auto;margin-left:16px;border-left:1px solid #d0d1c7;padding-left:22px;color:#666a61}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button,input,select{font:inherit;color:inherit;border:0;background:transparent}
+button,select{cursor:pointer;font-size:14px}
+button{justify-content:center;transition:background .22s,color .22s}
+#favorites,label,select,.actions button{background:#fffefa;border:1px solid #dcded6;border-radius:100px;min-height:44px;padding:0 18px}
+#favorites[aria-pressed=true],.save[aria-pressed=true]{color:#ae4328;background:#f9e4d8;border-color:#e8c0ad}
+[aria-pressed=true] .heart{fill:currentColor}
+.bar{margin:48px 0 32px}
+h1{font:normal clamp(44px,5.6vw,86px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:0}
+sup{font:700 17px Manrope,Arial;color:#b64621;letter-spacing:0;vertical-align:top;display:inline-block;margin:8px 0 0 13px}
+label{width:min(390px,40%);height:52px;gap:13px;color:#666a61}
+input{width:100%;min-width:0;outline:none;color:#21271f;font-size:16px}
+label:focus-within,:focus-visible{outline:2px solid #b9512c;outline-offset:3px}
+section{margin-bottom:24px}
+.switch{background:#ebece5;padding:4px;border-radius:28px;gap:1px}
+.switch button{padding:10px 19px;border-radius:23px;color:#61645b}
+.switch button[aria-pressed=true],#reset{background:#253e32;color:#fff}
+select{padding-right:10px;max-width:100%}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+article{min-width:0;position:relative}
+a{display:block;text-decoration:none;color:inherit;border-radius:16px}
+figure{margin:0;overflow:hidden;aspect-ratio:1.6;border-radius:16px;background:#e7e5dc;position:relative}
+img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.6,.3,1)}
+a:hover img{transform:scale(1.035)}
+h2{margin:14px 0 4px;font-size:clamp(20px,1.55vw,26px);line-height:1.24;font-weight:800;letter-spacing:-.045em}
+h2 svg{margin-left:7px;width:16px;height:16px}
+address{font-style:normal;color:#686d62;font-size:14px}
+h2,address{padding-right:92px;overflow-wrap:anywhere}
+.actions{gap:6px;position:absolute;top:calc((100cqw - 0px)*.625 + 14px);right:0}
+article{container-type:inline-size}
+.actions button{width:40px;min-height:40px;padding:0}
+@media(hover:hover){button:hover,.actions button:hover,#favorites:hover{background:#e3e8df}}
+#empty{text-align:center;padding:60px 0}
+#reset{margin:15px auto;border-radius:25px;padding:12px 22px}
+output{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);border-radius:30px;background:#253e32;color:white;padding:13px 22px;white-space:nowrap;box-shadow:0 6px 22px #0002}
+output:empty{display:none}
+@media(max-width:1050px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:730px){.bar{display:block;margin:30px 0 14px}label{width:100%;margin-top:22px}section{flex-wrap:wrap}.where{display:none}header{height:70px}.brand{font-size:21px;gap:5px}#favorites{padding:0 12px;font-size:13px}.switch button{padding:9px 12px;gap:6px}select{min-width:0;width:42%;padding:0 8px}#grid{gap:28px 16px}}
+@media(max-width:640px){#grid{grid-template-columns:1fr}}
+@media(max-width:400px){.switch svg{display:none}.brand svg{width:29px}h1{font-size:39px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 7 0 12 6 17 0 27 4 21 12Z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 4Q15 3 13 3H6Q3 3 3 6V13Q3 15 5 15"/></symbol>
+</svg>
+<main>
+<header>
+<div class="brand">Парная</div>
+<span class="where">Барнаул</span>
+<button id="favorites" aria-pressed="false"><svg class="heart"><use href="#heart"/></svg>Избранное <span id="total"></span></button>
+</header>
+<div class="bar"><h1>Бани и сауны<sup id="count"></sup></h1>
+<label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="Название или адрес" aria-label="Название или адрес"></label></div>
+<section>
+<div class="switch">
+<button id="sites" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9H22"/></svg>Сайты</button>
+<button id="photos" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m4 18 5-5 3 3 5-6 4 5"/><circle cx="9" cy="9" r="1"/></svg>Фото</button>
+</div>
+<select id="district" aria-label="Район Барнаула"><option value="">Все районы</option></select>
+</section>
+<div id="grid"></div>
+<div id="empty" hidden><p></p><button id="reset">Показать все сайты</button></div>
+<output id="notice" aria-live="polite"></output>
+</main>
+<template id="card">
+<article>
+<a target="_blank" rel="noopener"><figure><img alt="" loading="lazy" width="1280" height="800"></figure><h2><svg viewBox="0 0 24 24"><path d="M5 19 19 5M5 5H19V19"/></svg></h2><address></address></a>
+<div class="actions">
+<button class="copy" title="Скопировать ссылку" aria-label="Скопировать ссылку"><svg><use href="#copy"/></svg></button>
+<button class="save" title="В избранное" aria-label="В избранное"><svg class="heart"><use href="#heart"/></svg></button>
+</div>
+</article>
+</template>
+<script>
+const rows=[["Aqua house", "улица Солнечная Поляна, 15", "aqua-house", "Ленинский"], ["Smola", "Власихинская улица, 67а/276", "smola", "Индустриальный"], ["Vata", "улица Панкратова, 49Б", "vata", "Ленинский"], ["Адель", "Южный проезд, 14", "adel", "Индустриальный"], ["Алтайская Сказка", "Власихинская улица, 59", "altayskaya-skazka", "Индустриальный"], ["Амулет", "Власихинская улица, 67в/23", "amulet", "Индустриальный"], ["Амфибия", "улица Мусоргского, 22", "amfibiya", "Центральный"], ["Астерия", "Базовый проезд, 7", "asteriya", "Ленинский"], ["Ат-сервис", "улица 80 Гвардейской Дивизии, 2а", "at-servis", "Железнодорожный"], ["Банька", "улица Матросова, 218а", "banka", "Железнодорожный"], ["Баня круглый год", "Северо-Западная улица, 119", "banya-kruglyy-god", "Железнодорожный"], ["Баня на Власихинской", "Власихинская улица, 59г/8а", "banya-na-vlasihinskoy", "Индустриальный"], ["Баня на дровах", "бульвар 9 Января, 91", "banya-na-drovah-9-yanvarya", "Октябрьский"], ["Баня на дровах", "Советской Армии, 109", "banya-na-drovah-sovetskoy-armii", "Железнодорожный"], ["Баня №8", "улица Суворова, 9", "banya-8", "Индустриальный"], ["Белая ворона", "Власихинская улица, 67а к2", "belaya-vorona", "Индустриальный"], ["Белуга Клуб", "Правобережный тракт, 46", "beluga-klub", ""], ["Белуха", "улица Эмилии Алексеевой, 9Б", "beluha", "Октябрьский"], ["Белый Орёл", "Мраморная улица, 38", "belyy-orel", "Индустриальный"], ["Благодать", "Власихинская улица, 59г/40", "blagodat", "Индустриальный"], ["В Баньке", "улица Никитина, 192Б", "v-banke", "Центральный"], ["Вилла Венеция", "Пароходная улица, 49", "villa-venetsiya", "Центральный"], ["Водолей", "улица Эмилии Алексеевой, 60а", "vodoley", "Ленинский"], ["Высокий яр", "СНТ Центральное, 462", "vysokiy-yar", "Центральный"], ["Гараж", "улица Малахова, 81а", "garazh", "Ленинский"], ["Генеральские бани", "улица Фурманова, 18в", "generalskie-bani", "Железнодорожный"], ["Генио", "улица Попова, 254в", "genio", "Индустриальный"], ["Градус", "Власихинская улица, 67а к1", "gradus", "Индустриальный"], ["Гуляй Вася", "улица Малахова, 18/7", "gulyay-vasya", "Ленинский"], ["Гущинские бани и сауны", "улица Гущина, 177а", "guschinskie-bani-i-sauny", "Ленинский"], ["Дача", "Власихинская улица, 69е/117", "dacha", "Индустриальный"], ["Дом сказка", "Змеиногорский тракт, 91Б/509", "dom-skazka", "Центральный"], ["Древний Рим", "улица Эмилии Алексеевой, 9Б", "drevniy-rim", "Октябрьский"], ["Елки-палки", "Майская улица, 100Б", "elki-palki", "Центральный"], ["Жара", "улица Матросова, 9", "zhara", "Железнодорожный"], ["Зодиак", "проспект Калинина, 67в", "zodiak", "Октябрьский"], ["Золотая", "Власихинская улица, 59г/30", "zolotaya", "Индустриальный"], ["Золотая рыбка", "улица Крупской, 107", "zolotaya-rybka", "Железнодорожный"], ["Золотой стандарт", "Власихинская улица, 67а/513", "zolotoy-standart", "Индустриальный"], ["Ивлева 64", "улица Н. Ивлева, 64", "ivleva-64", "Центральный"], ["Калипсо", "улица Смирнова, 7", "kalipso", "Железнодорожный"], ["Клеопатра", "проспект Калинина, 26/1", "kleopatra", "Октябрьский"], ["Кристалл", "улица Малахова, 157а", "kristall", "Индустриальный"], ["Крылатых", "Власихинская улица, 69т", "krylatyh", "Индустриальный"], ["Купель", "Власихинская улица, 59г/31", "kupel", "Индустриальный"], ["Лисья нора", "проспект Космонавтов, 14Б", "lisya-nora", "Ленинский"], ["Любимый дом", "Власихинская улица, 67в/255", "lyubimyy-dom", "Индустриальный"], ["Люкс", "улица Юрина, 186", "lyuks", "Ленинский"], ["Майорка", "улица Шумакова, 59", "mayorka", "Индустриальный"], ["Малибу", "улица Панфиловцев, 16", "malibu", "Индустриальный"], ["Мальта", "улица Малахова, 99", "malta-malahova", "Индустриальный"], ["Мальта", "улица Папанинцев, 111", "malta-papanintsev", "Центральный"], ["Место отдыха", "улица Малахова, 18/106", "mesto-otdyha", "Ленинский"], ["Мечта", "улица Антона Петрова, 238в", "mechta", "Ленинский"], ["Мираж", "Озёрная улица, 95Б", "mirazh", "Ленинский"], ["На Балтийской", "Балтийская улица, 62", "na-baltiyskoy", "Индустриальный"], ["Нептун", "улица Никитина, 2", "neptun", "Центральный"], ["Никитинский", "улица Никитина, 161", "nikitinskiy", "Центральный"], ["Ночка", "улица Панфиловцев, 16", "nochka", "Индустриальный"], ["Одиссея", "улица Германа Титова, 35а", "odisseya", "Ленинский"], ["Престиж", "Взлётная улица, 57", "prestizh", "Индустриальный"], ["Привал", "улица Папанинцев, 116", "prival", "Железнодорожный"], ["Птица", "улица Панфиловцев, 35", "ptitsa", "Индустриальный"], ["Пятница", "улица Суворова, 9", "pyatnitsa", "Индустриальный"], ["Райский уголок", "Власихинская улица, 59г/3", "rayskiy-ugolok", "Индустриальный"], ["Ранчо", "Власихинская улица, 59г/38", "rancho", "Индустриальный"], ["Родник", "Советской Армии, 142а", "rodnik", "Ленинский"], ["Рублевка", "Власихинская улица, 67а/505", "rublevka", "Индустриальный"], ["Русская банька", "проспект Космонавтов, 20а/81", "russkaya-banka", "Ленинский"], ["Русская баня", "улица Панкратова, 32", "russkaya-banya", "Ленинский"], ["Русские бани", "Тимуровская улица, 74", "russkie-bani", "Октябрьский"], ["С легким паром", "улица Гоголя, 97а", "s-legkim-parom", "Центральный"], ["Седьмое небо", "2-я Строительная улица, 21Б", "sedmoe-nebo", "Железнодорожный"], ["Семь гномов", "улица Юрина, 273в", "sem-gnomov", "Ленинский"], ["Сказка", "улица Аванесова, 100", "skazka", "Центральный"], ["Славное место", "Широкая просека, 15", "slavnoe-mesto", "Центральный"], ["Славянские бани", "улица Халманова, 21а", "slavyanskie-bani", "Ленинский"], ["Телогрейка", "улица Кулагина, 16г/1", "telogreyka", "Октябрьский"], ["Теплое течение", "улица Попова, 115", "teploe-techenie", "Индустриальный"], ["Теремок", "Власихинская улица, 67а/116", "teremok", "Индустриальный"], ["Тимуровские бани", "Тимуровская улица, 40", "timurovskie-bani", "Октябрьский"], ["Традиция", "Южный тракт, 11/845", "traditsiya", "Центральный"], ["Три медведя", "улица Рубусина, 11", "tri-medvedya", "Ленинский"], ["Удачная", "улица Пушкина, 38а", "udachnaya", "Центральный"], ["Хвоя", "Власихинская улица, 59г/326", "hvoya", "Индустриальный"], ["Чудо-бани", "переулок Некрасова, 1", "chudo-bani", "Центральный"], ["Экзотика", "улица Юрина, 186а", "ekzotika", "Ленинский"], ["Экодрев", "Власихинская улица, 69е/2", "ekodrev", "Индустриальный"], ["Южные бани", "Южный тракт, 9", "yuzhnye-bani", "Центральный"], ["Южные грани", "улица Мусоргского, 33/549", "yuzhnye-grani", "Центральный"]];
+const el=id=>document.getElementById(id), search=el('search'), area=el('district'), grid=el('grid');
+let saved=new Set(), photos=false, only=false, timer;
+try{saved=new Set(JSON.parse(localStorage.getItem('parnaya:stars')||'[]'))}catch{}
+const normalize=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]/g,'');
+for(const d of [...new Set(rows.map(r=>r[3]))].filter(Boolean).sort())area.add(new Option(d,d));
+function pressed(b,value){b.setAttribute('aria-pressed',String(value))}
+const cards=rows.map(([name,address,slug,district])=>{
+  const node=el('card').content.firstElementChild.cloneNode(true);
+  const a=node.querySelector('a'), img=node.querySelector('img'), save=node.querySelector('.save');
+  a.href='/s/'+slug+'/';
+  a.title='Открыть сайт «'+name+'»';
+  node.querySelector('h2').prepend(name);
+  node.querySelector('address').textContent=address;
+  function mark(){
+    pressed(save,saved.has(slug));
+    save.title=saved.has(slug)?'Убрать из избранного':'В избранное';
+    save.setAttribute('aria-label',save.title+' · '+name);
+  }
+  mark();
+  save.onclick=()=>{
+    if(saved.has(slug))saved.delete(slug);else saved.add(slug);
+    try{localStorage.setItem('parnaya:stars',JSON.stringify([...saved]))}catch{}
+    mark();el('total').textContent=saved.size;
+    if(only)render();
+  };
+  node.querySelector('.copy').onclick=async()=>{
+    try{
+      await navigator.clipboard.writeText(a.href);
+      el('notice').textContent='Ссылка скопирована';
+      clearTimeout(timer);timer=setTimeout(()=>el('notice').textContent='',1900);
+    }catch{prompt('Скопируйте ссылку',a.href)}
+  };
+  return {node,img,slug,district,key:normalize(name+address+district+slug)};
+});
+function render(){
+  const q=normalize(search.value), fragment=document.createDocumentFragment();
+  for(const c of cards){
+    if(!c.key.includes(q)||(area.value&&area.value!==c.district)||(only&&!saved.has(c.slug)))continue;
+    const src=photos?'/s/'+c.slug+'/public/0-s.webp':'/previews/'+c.slug+'.jpg';
+    if(c.img.getAttribute('src')!==src)c.img.src=src;
+    fragment.append(c.node);
+  }
+  grid.replaceChildren(fragment);
+  el('count').textContent=grid.childElementCount;
+  el('total').textContent=saved.size;
+  el('empty').hidden=!!grid.childElementCount;
+  el('empty').querySelector('p').textContent=only&&!saved.size?'Нажмите на сердце рядом с названием, чтобы сохранить сайт.':'По вашему запросу ничего не найдено.';
+  pressed(el('photos'),photos);pressed(el('sites'),!photos);pressed(el('favorites'),only);
+}
+el('sites').onclick=()=>{photos=false;render()};
+el('photos').onclick=()=>{photos=true;render()};
+el('favorites').onclick=()=>{only=!only;render()};
+el('reset').onclick=()=>{only=false;area.value=search.value='';render()};
+search.oninput=area.onchange=render;
+render();
+</script>
+</html>
