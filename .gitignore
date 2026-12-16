@@ -1,0 +1,5 @@
+.vercel/
+.env*
+*.py
+*.cmd
+.price-admin-private.json
